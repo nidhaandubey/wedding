@@ -1,0 +1,134 @@
+{
+  "couple": {
+    "bride": "Nidhi",
+    "groom": "Dilip",
+    "brideHindi": "निधि",
+    "groomHindi": "दिलीप",
+    "tagline": "A love story blessed by the spirit of Banaras",
+    "guestDefault": "Dear Family & Friends"
+  },
+  "wedding": {
+    "date": "2027-02-15T19:00:00+05:30",
+    "dateLabel": "Monday, 15 February 2027",
+    "city": "Varanasi, Uttar Pradesh",
+    "intro": "With the blessings of our families and the grace of the Almighty, we invite you to join us as Nidhi and Dilip begin their forever. Your presence will make our celebrations complete.",
+    "invocation": "श्री गणेशाय नमः"
+  },
+  "families": {
+    "bride": "The Dubey Family",
+    "groom": "The Dubey Family",
+    "blessing": "Together with our families"
+  },
+  "events": [
+    {
+      "id": "tilak",
+      "name": "Tilak",
+      "hindi": "तिलक समारोह",
+      "date": "Wednesday, 3 February 2027",
+      "time": "Evening, 7:00 PM onwards",
+      "venue": "Ghazipur, Uttar Pradesh",
+      "address": "",
+      "dressCode": "Traditional Indian",
+      "description": "An auspicious beginning to the wedding celebrations, surrounded by family, blessings and traditions.",
+      "musicFile": "audio/tilak.mp3",
+      "image": "photos/tilak.jpg",
+      "rituals": [
+        "Ganesh puja and blessings",
+        "Tilak applied to the groom",
+        "Exchange of shagun and gifts",
+        "Family lunch or dinner"
+      ],
+      "colours": "Saffron, maroon and cream",
+      "musicName": "Shehnai in raag Bhupali",
+      "mapUrl": "https://www.google.com/maps/place/Ghazipur,+Uttar+Pradesh/@25.5746086,83.5299958,12569m/data=!3m2!1e3!4b1!4m6!3m5!1s0x3991ff78350bdfbf:0xc4a72451c0503586!8m2!3d25.5877901!4d83.5783078!16zL20vMDVmdjZz"
+    },
+    {
+      "id": "mehendi",
+      "name": "Mehendi",
+      "hindi": "मेहंदी समारोह",
+      "date": "Saturday, 13 February 2027",
+      "time": "Evening, 7:00 PM onwards",
+      "venue": "Venue details to follow",
+      "address": "",
+      "dressCode": "Colourful festive wear",
+      "description": "A joyful celebration of colour, henna, laughter and beautiful memories.",
+      "musicFile": "audio/mehendi.mp3",
+      "image": "photos/mehendi.jpg",
+      "rituals": [
+        "Bridal mehendi for Nidhi",
+        "Henna for family and friends",
+        "Folk songs and dancing",
+        "Snacks and refreshments"
+      ],
+      "colours": "Greens and pinks. Short or loose sleeves help",
+      "musicName": "Sitar in raag Kafi with dholak"
+    },
+    {
+      "id": "haldi",
+      "name": "Haldi",
+      "hindi": "हल्दी समारोह",
+      "date": "Sunday, 14 February 2027",
+      "time": "Evening, 7:00 PM onwards",
+      "venue": "Venue details to follow",
+      "address": "",
+      "dressCode": "Yellow / traditional",
+      "description": "A sunshine-filled celebration with blessings, music and the warmth of our loved ones.",
+      "musicFile": "audio/haldi.mp3",
+      "image": "photos/haldi.jpg",
+      "rituals": [
+        "Turmeric paste for bride and groom",
+        "Blessings from elders",
+        "Flower shower and singing"
+      ],
+      "colours": "Yellow. Wear clothes that can take a stain",
+      "musicName": "Bright flute tune in Bilawal"
+    },
+    {
+      "id": "wedding",
+      "name": "Shubh Vivah",
+      "hindi": "शुभ विवाह",
+      "date": "Monday, 15 February 2027",
+      "time": "Evening, 7:00 PM onwards",
+      "venue": "Shiv Aangan Banquet & Resorts",
+      "address": "Shiv Aangan Banquet & Resorts, Varanasi, Uttar Pradesh, India",
+      "dressCode": "Traditional Indian",
+      "description": "The day our two journeys become one. Join us as we exchange vows and begin a new chapter.",
+      "musicFile": "audio/wedding.mp3",
+      "image": "photos/wedding.jpg",
+      "rituals": [
+        "Baraat and welcome at the door",
+        "Jaimala, exchange of garlands",
+        "Kanyadaan",
+        "Saat pheras around the sacred fire",
+        "Sindoor and mangalsutra",
+        "Vidai farewell"
+      ],
+      "colours": "Festive Indian finery. Carry a shawl for the evening",
+      "musicName": "Shehnai in raag Yaman"
+    }
+  ],
+  "venue": {
+    "name": "Shiv Aangan Banquet & Resorts",
+    "description": "We look forward to welcoming you to our wedding celebration in the timeless city of Banaras. Join us for an evening filled with rituals, joy and togetherness.",
+    "mapUrl": "https://www.google.com/maps/place/Shiv+Aangan+Banquet+%26+Resorts/@25.389932,82.9623812,242m/data=!3m1!1e3!4m14!1m7!3m6!1s0x398e2dba93fdb0ad:0xc20400110c7864d8!2sShiv+Aangan+Banquet+%26+Resorts!8m2!3d25.3892774!4d82.962706!16s%2Fg%2F11z1w7kctv!3m5!1s0x398e2dba93fdb0ad:0xc20400110c7864d8!8m2!3d25.3892774!4d82.962706!16s%2Fg%2F11z1w7kctv"
+  },
+  "contact": {
+    "whatsappNumber": "918299797855",
+    "rsvpBy": "Kindly reply at your convenience",
+    "hostName": "Nidhi & Dilip"
+  },
+  "media": {
+    "defaultMusicFile": "audio/banaras-theme.mp3",
+    "hero": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Scindia_Ghat_in_morning,_Varanasi,_Uttar_Pradesh,_India_(2012).jpg?width=1600",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Varanasi_Munshi_Ghat3.jpg?width=1600",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Chet_Singh_Ghat_in_Varanasi.jpg?width=1600"
+    ],
+    "credits": [
+      "Scindia Ghat in morning, Varanasi, Uttar Pradesh, India (2012).jpg",
+      "Standing, Ganga Aarti at Dashashwamedh Ghat, Varanasi.jpg",
+      "Varanasi Munshi Ghat3.jpg",
+      "Chet Singh Ghat in Varanasi.jpg"
+    ]
+  }
+}
